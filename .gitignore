@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+
+.env
+
+*.spec
+
+temp_*.png
+website/AI_File_Organizer_Linux
